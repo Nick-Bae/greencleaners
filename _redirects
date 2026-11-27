@@ -1,0 +1,8 @@
+# Netlify rewrite rules. Status 200 = internal rewrite (URL in the address
+# bar stays as the clean path). Needed so Twilio's A2P vetter can reach the
+# legal pages at exactly /privacy and /terms as declared on our brand
+# registration.
+
+/privacy             /privacy.html             200
+/terms               /terms.html               200
+/sms-consent-form    /sms-consent-form.html    200

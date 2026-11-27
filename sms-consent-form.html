@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Printable SMS order updates consent form for Green Cleaners customers.">
+    <title>SMS Consent Form &mdash; Green Cleaners</title>
+    <style>
+      :root {
+        --green: #1f5b3a;
+        --ink: #111;
+        --muted: #555;
+      }
+      * { box-sizing: border-box; }
+      html, body {
+        margin: 0;
+        padding: 0;
+        background: #f3f3f3;
+        color: var(--ink);
+        font-family: Helvetica, Arial, sans-serif;
+        font-size: 14px;
+        line-height: 1.5;
+      }
+
+      /* One US-Letter "page" centered on screen; prints as a single sheet. */
+      .page {
+        width: 8.5in;
+        min-height: 11in;
+        margin: 24px auto;
+        padding: 0.75in 0.75in 0.75in;
+        background: #fff;
+        box-shadow: 0 1px 4px rgba(0,0,0,0.08);
+      }
+
+      .brand {
+        font-size: 28px;
+        font-weight: 700;
+        color: var(--green);
+        margin: 0;
+      }
+      .brand-contact {
+        color: var(--muted);
+        font-size: 12.5px;
+        margin: 4px 0 12px;
+      }
+      hr.rule {
+        border: 0;
+        border-top: 2px solid var(--green);
+        margin: 0 0 40px;
+      }
+
+      h1 {
+        font-size: 20px;
+        font-weight: 700;
+        margin: 0 0 16px;
+      }
+      p.intro {
+        margin: 0 0 28px;
+      }
+
+      .consent {
+        display: flex;
+        gap: 14px;
+        align-items: flex-start;
+        margin: 0 0 40px;
+      }
+      .consent .checkbox {
+        flex: 0 0 22px;
+        width: 22px;
+        height: 22px;
+        border: 2px solid var(--ink);
+        display: inline-block;
+        margin-top: 2px;
+      }
+      .consent p {
+        margin: 0;
+        line-height: 1.55;
+      }
+
+      .field {
+        display: flex;
+        align-items: flex-end;
+        gap: 10px;
+        margin: 0 0 28px;
+      }
+      .field label {
+        font-weight: 700;
+        white-space: nowrap;
+      }
+      .field .line {
+        flex: 1;
+        border-bottom: 1px solid var(--ink);
+        height: 22px;
+      }
+      .field.row {
+        gap: 20px;
+      }
+      .field.row > .line.short {
+        flex: 0 0 180px;
+      }
+
+      .footer {
+        margin-top: 60px;
+        padding-top: 16px;
+        border-top: 1px solid var(--green);
+        color: var(--muted);
+        font-size: 11px;
+      }
+
+      .screen-only { max-width: 8.5in; margin: 16px auto 0; text-align: right; }
+      .screen-only button {
+        font: inherit;
+        padding: 8px 14px;
+        background: var(--green);
+        color: #fff;
+        border: 0;
+        border-radius: 6px;
+        cursor: pointer;
+      }
+
+      @media print {
+        html, body { background: #fff; }
+        .page {
+          margin: 0;
+          box-shadow: none;
+          width: 100%;
+          min-height: 0;
+          padding: 0.5in;
+        }
+        .screen-only { display: none; }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="screen-only">
+      <button type="button" onclick="window.print()">Print this form</button>
+    </div>
+
+    <article class="page" aria-labelledby="form-title">
+      <p class="brand">Green Cleaners</p>
+      <p class="brand-contact">756 Sheridan Rd, Highwood, IL 60040 &middot; 847-433-5151 &middot; <a href="mailto:info@greencleanerspro.com">info@greencleanerspro.com</a></p>
+      <hr class="rule">
+
+      <h1 id="form-title">SMS Order Updates &mdash; Consent Form</h1>
+      <p class="intro">Please check the box below and provide your mobile number if you would like to receive text messages from Green Cleaners about your order.</p>
+
+      <div class="consent">
+        <span class="checkbox" aria-hidden="true"></span>
+        <p>I agree to receive SMS order updates from Green Cleaners (pickup, ready, delivery). Message frequency varies. Message and data rates may apply. Reply STOP to opt out, HELP for help. Privacy: <a href="/privacy">greencleanerspro.com/privacy</a></p>
+      </div>
+
+      <div class="field">
+        <label>Mobile #:</label>
+        <span class="line"></span>
+      </div>
+
+      <div class="field">
+        <label>Name:</label>
+        <span class="line"></span>
+      </div>
+
+      <div class="field row">
+        <label>Signature:</label>
+        <span class="line"></span>
+        <label>Date:</label>
+        <span class="line short"></span>
+      </div>
+
+      <p class="footer">Green Cleaners &middot; 756 Sheridan Rd, Highwood, IL 60040 &middot; info@greencleanerspro.com &middot; 847-433-5151</p>
+    </article>
+  </body>
+</html>
